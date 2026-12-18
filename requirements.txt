@@ -1,0 +1,10 @@
+# The direct dependencies these examples were last run with, 2026-12-17 UTC (Python 3.14.6, Windows).
+# requirements-lock.txt is the full pip freeze of that environment.
+apify-client==1.12.2
+langchain-apify==0.1.4
+langchain-core==0.3.86
+langchain-text-splitters==0.3.11
+langgraph==1.0.1
+llama-index-core==0.14.26
+llama-index-readers-apify==0.7.0
+pydantic==2.14.4
